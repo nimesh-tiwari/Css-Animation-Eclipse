@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 62.5%;
+}
+body{
+    height: 100vh;
+    background-color: #ffe4d6;
+    display: grid;
+    place-items: center;
+
+}
+.universe{
+    height: 100vh;
+    width: 100vw;
+    background-color: #ffbb5c;
+    display: grid;
+    place-items: center;
+    animation: sky 10s ease-in-out infinite;
+}
+@keyframes sky{
+    0%{
+        background-color: #ffbb5c;
+    }
+    25%{
+        background-color: #fcbf49;
+    }
+    50%{
+        background-color: #000;
+    }
+    75%{
+        background-color: #fcbf49;
+    }
+    100%{
+        background-color: #ffbb5c;
+    }
+}
+.sun{
+    height: 30rem;
+    width: 30rem;
+    background-color: #e25e3e;
+    border-radius: 50%;
+    position: relative;
+    overflow: hidden;
+    
+}
+.sun::before{
+  content: "";
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  height: 28rem;
+  width: 28rem;
+  border-radius: 50%;
+  background-color: #000;
+  animation: eclipse 10s ease-in-out infinite;
+}
+@keyframes eclipse{
+   0%{
+       translate: 110%;
+       scale: 1.1;
+   }
+   50%{
+       translate: 0%;
+       scale: 1.02;
+       
+   }
+   100%{
+       translate: -110%;
+       scale: 1.1;
+   }
+}
